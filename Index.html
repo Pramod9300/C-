@@ -1,0 +1,9 @@
+mkdir docker-webapp
+pwd
+cd docker-webapp
+touch index.html
+notepad index.html
+touch Dockerfile
+notepad Dockerfile
+docker build -t mywebapp .
+docker run -d -p 8080:80 mywrbapp
